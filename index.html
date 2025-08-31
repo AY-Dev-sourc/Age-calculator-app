@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Age calculator app</title>
+    <link rel="shortcut icon" href="/images/favicon-32x32.png" type="image/x-icon">
+    <link rel="stylesheet" href="layout.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="effect.css">
+</head>
+<body>
+    <main class="container">
+            <section class="field">
+                <form id="field" class="field-card">
+                    <div class="field">
+                        <label for="day">DAY</label><br>
+                        <input inputmode="numeric" id="day" placeholder="DD">
+                        <div class="err" id="errDay"></div>
+                    </div>
+                    <div class="field">
+                        <label for="month">MONTH</label><br>
+                        <input inputmode="numeric" id="month" placeholder="MM">
+                        <div class="err" id="errMonth"></div>
+                    </div>
+                    <div class="field" aria-live="">
+                        <label for="year">YEAR</label><br>
+                        <input inputmode="numeric" id="year" placeholder="YYYY">
+                        <div class="err" id="errYear"></div>
+                    </div>
+                </form>
+            </section>
+            <section class="submit">
+                <button type="submit" form="field" id="submit">
+                    <img src="./images/icon-arrow.svg" alt="arrow">
+                </button>
+                <div class="line"></div>
+            </section>
+            <section class="result">
+                <div class="num"><span id="years">--</span> years</div>
+                <div class="num"><span id="months">--</span> months</div>
+                <div class="num"><span id="days">--</span> days</div>
+            </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

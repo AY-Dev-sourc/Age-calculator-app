@@ -1,0 +1,57 @@
+:root{
+    /* Colors */
+    --Purple500: hsl(259, 100%, 65%);
+    --Red400: hsl(0, 100%, 67%);
+    --White: hsl(0, 100%, 100%);
+    --Grey100: hsl(0, 0%, 94%);
+    --Grey200: hsl(0, 0%, 86%);
+    --Grey500: hsl(0, 1%, 44%);
+    --Black: hsl(0, 0%, 0%);
+    /* Weights */
+    --Weight4: 400;
+    --Weight7: 700;
+    --Weight8: 800;
+}
+*{
+    font-family: 'Poppins',sans-serif;
+}
+body{
+    background-color: var(--Grey100);
+}
+.container{
+    background-color: var(--White);
+}
+.field label{
+    color: var(--Grey500);
+    font-weight: var(--Weight7);
+    font-size: 0.8rem;
+}
+.field input{
+    outline: none;
+    border: 1px solid var(--Grey200);
+    font-size: 1.4em;
+    width: 100%;
+    height: 2em;
+    border-radius: 8px;
+}
+.submit button{
+    outline: none;
+    border: none;
+    border-radius: 50%;
+    background-color: var(--Purple500);
+    cursor: pointer;
+    transition: background-color 0.4s;
+}
+.submit button img{
+    width: 2em;
+    height: 2em;
+    margin: 1em;
+}
+
+.num{
+    font-weight: var(--Weight8);
+    font-style: italic;
+}
+.num span{
+    color: var(--Purple500);
+}

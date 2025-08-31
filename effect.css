@@ -1,0 +1,33 @@
+:root{
+    --Purple500: hsl(259, 100%, 65%);
+    --Red400: hsl(0, 100%, 67%);
+    --White: hsl(0, 100%, 100%);
+    --Grey100: hsl(0, 0%, 94%);
+    --Grey200: hsl(0, 0%, 86%);
+    --Grey500: hsl(0, 1%, 44%);
+    --Black: hsl(0, 0%, 0%);
+    /* Weights */
+    --Weight4: 400;
+    --Weight7: 700;
+    --Weight8: 800;
+}
+.submit button:hover{
+    background-color: var(--Black);
+}
+.field input:focus{
+    border: 1px solid var(--Purple500);
+}
+
+.field label.error{
+    color: var(--Red400);
+}
+.field input.error{
+    border: 1px solid var(--Red400);
+}
+
+.field .err{
+    color: var(--Red400);
+    font-style: italic;
+    font-weight: var(--Weight4);
+    font-size: 0.9rem;
+}
